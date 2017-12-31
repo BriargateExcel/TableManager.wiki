@@ -3,7 +3,7 @@ The BriargateExcel table manager depends on properly setting up the Excel table.
 2. Unlock any columns where the user can edit the data
 3. Set up data validation as desired for the editable columns
 4. Set up the Excel file
-![](https://github.com/BriargateExcel/TableManager/blob/master/Pictures/Field%20Descriptions.JPG)
+![Table Setup](https://github.com/BriargateExcel/TableManager/blob/master/Pictures/Field%20Descriptions.JPG)
 ### Unlocking the columns
 1. Select the editable columns of the table
 2. press Ctl-1 to bring up the cell format menu
