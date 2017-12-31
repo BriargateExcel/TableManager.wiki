@@ -4,4 +4,4 @@ The user must configure the table by locking/unlocking the columns and setting a
 
 The user must also make some additions to the file containing the table: add a code module and adjust the file's ability to access the VBA Project.
 
-This Wiki and multiple posts at BriargateExcel provide all the instruction needed for the user to take advantage of the capabilities of the BriargateExcel Table Manager.
+This Wiki and multiple posts at [BriargateExcel](BriargateExcel.com) provide all the instruction needed for the user to take advantage of the capabilities of the BriargateExcel Table Manager.
