@@ -9,3 +9,5 @@ The user must also make some additions to the file containing the table: add a c
 This Wiki and multiple posts at [BriargateExcel](BriargateExcel.com) provide all the instruction needed for the user to take advantage of the capabilities of the BriargateExcel Table Manager.
 
 Here is an [example file](https://github.com/BriargateExcel/TableManager/blob/master/Table_Manager_Example.xlsm) you can download and try out. You will have to add the [xlam](https://github.com/BriargateExcel/TableManager/blob/master/TableManager.xlam) file to your add-ins directory to use the example.
+
+Here is an [example](https://github.com/BriargateExcel/TableManager/wiki/Table-Manager-Example) of what the table manager can do.
