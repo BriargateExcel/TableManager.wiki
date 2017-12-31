@@ -1,3 +1,3 @@
 this is a sidebar test
-line 2
-line 3
+
+[Table Manager Example](https://github.com/BriargateExcel/TableManager/wiki/Table-Manager-Example)
