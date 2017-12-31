@@ -1,3 +1,5 @@
+![BriargateExcel](https://github.com/BriargateExcel/TableManager/blob/master/BE%20Logo.jpg)
+
 BriargateExcel has created an enhanced table manager for Excel tables. The enhanced table manager allows the user to maintain an Excel table via a form that's created from the table. The form shows one line of the table at a time and allows the user to navigate through the table, add and delete rows of the table, modify the contents of one row of the table at a time, and verify the modifications against the table's data validation against the form's contents before committing the data in the form to a row of the table.
 
 The user must configure the table by locking/unlocking the columns and setting appropriate data validation for each column of the table.
