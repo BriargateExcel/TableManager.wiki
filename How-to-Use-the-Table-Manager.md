@@ -11,5 +11,4 @@ There are two other routines in the `Alt-F8` menu.
 `ExtendDataValidation` copies the data validation parameters in the top row of each table and copies the data validation information to all cells in the column. It iterates across the columns of each table. Using the table's form slightly modifies the data validation in the table such that Excel believes that a column's entries each have different data validation parameters. Visually inspecting the data validation in each cell of a column reveals no visible differences but Excel believes they are different.
 
 ## Known Problems
-* If you run `ExtendDataValidation` you have rebuild the tables with `Auto_Open()` before you can run `BuildDataDescriptionTable`
 * `ExtendDataValidation` should be unnecessary. The table manager should either perform it automatically as it exits from the table's form.
