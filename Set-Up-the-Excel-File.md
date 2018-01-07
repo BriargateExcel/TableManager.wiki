@@ -9,3 +9,9 @@ There are four things you need to do to your Excel file to use the BriargateExce
 ## Add a Standard Module
 * Open the Visual Basic window with Alt-F11
 * Add the code labeled [Module1.bas](https://github.com/BriargateExcel/TableManager) to a new standard module
+## Add a reference to TableManager.xlam
+* Open the Developer Visual Basic window
+* Open Tools then References
+* Using Browse, locate the TableManager.xlam file in the Microsoft Add-Ins folder and select it
+## Allow Access to the VBProject
+
