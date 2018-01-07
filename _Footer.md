@@ -1,1 +1,1 @@
-Find more content at [BriargateExcel](BriargateExcel.com)
+Find more content at BriargateExcel.com
